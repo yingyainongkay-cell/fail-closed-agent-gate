@@ -1,0 +1,14 @@
+{
+  "system": "Constitutional Trust OS",
+  "version": "3.1-FROZEN",
+  "status": "BLOCKED",
+  "gates": {
+    "MCP": "ENFORCED",
+    "ACP": "ENFORCED",
+    "A2A": "ENFORCED"
+  },
+  "verification": {
+    "independent_verification": "NOT_RUN",
+    "release_authorization": "DENY"
+  }
+}

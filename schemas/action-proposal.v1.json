@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ActionProposal",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "proposal_id",
+    "session_id",
+    "timestamp_utc",
+    "action",
+    "parameters",
+    "justification"
+  ],
+  "properties": {
+    "proposal_id": {
+      "type": "string",
+      "pattern": "^prop_[a-zA-Z0-9]{16,32}$"
+    },
+    "session_id": {
+      "type": "string",
+      "pattern": "^sess_[a-zA-Z0-9]{16,32}$"
+    },
+    "timestamp_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "http_get",
+        "read_internal_doc",
+        "send_webhook"
+      ]
+    },
+    "justification": {
+      "type": "string",
+      "maxLength": 500
+    }
+  }
+}

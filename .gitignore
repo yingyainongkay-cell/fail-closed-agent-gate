@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.zip
+quarantine/
+.pytest_cache/
+verifier_work/
