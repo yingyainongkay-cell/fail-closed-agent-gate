@@ -1,0 +1,13 @@
+## 2026-11-28 - MAS v3.1 FROZEN - PUSHED + CI GREEN
+- Repo: yingyainongkay-cell / fail-closed-agent-gate (Public, TESTING ONLY)
+- Commit 1: 17c1af3 - MAS v3.1 FROZEN Baseline
+- Commit 2: 2c186fa - fix(ci): install deps before pytest (CI only)
+- Author: yingyainongkay-cell test@example.com (ไม่มีอีเมลจริงหลุด)
+- Colab: Python 3.13.18 / pytest 8.4.2 / 5 passed in 0.15s
+- GH Actions: Python 3.12.16 / pytest 9.2.0 / succeeded in 7s
+- F-05: 25 files (no cache)
+- ZIP SHA-256: [STRIPPED 65 bytes] F-01 NOT_IMPLEMENTED, F-02 NOT_IMPLEMENTED
+- Status: FROZEN / DEMO GREEN / PROD BLOCKED
+- INDEPENDENT VERIFICATION = NOT_RUN
+- RELEASE AUTHORIZATION = DENY
+- Note: commit 2c186fa message มี UI artifact ติดมา ไม่กระทบโค้ด ไม่ force-push แก้
